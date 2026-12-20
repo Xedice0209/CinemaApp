@@ -1,0 +1,4 @@
+1|Son qatar|Triller|118|16
+2|Dəniz kənarı|Dram|105|12
+3|Ulduz tozu|Elmi fantastika|132|12
+4|Gülüş gecəsi|Komediya|96|6
